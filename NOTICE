@@ -1,0 +1,30 @@
+Explicit, machine-checked versions of the Overfull and 1-Factorization Conjectures
+Copyright (c) 2026 PandaWill
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software developed by Juan Pablo Traverso Gianini,
+Copyright (c) 2026, licensed under the Apache License, Version 2.0:
+
+  * github.com/jtraverso/vizing, commit 33b2de836095cf92bc1dec33b6f8787e4036bbc6
+    (files LeanPool/Vizing/Basic, Endpoints, Kempe, Fan, Step, Main);
+  * github.com/jtraverso/overfull-critical-graphs,
+    commit b85da9ac66e0fb8b9873a8bea0c057f78c9d186c
+    (files Overfull/Basic, Multifan, VAL, Linkage, Kierstead, Shift, Kierstead4,
+    KempeTools, ForkBasic, Fork56a, Fork56b, Fork56, Fork57a, Fork57b, Fork58,
+    ForkFinal, ForkFinal2, Fork59, Fork).
+
+These files were adapted to Lean v4.33.1 and concatenated into
+  OverfullExplicit/Vendor/Vizing.lean
+  OverfullExplicit/Vendor/Toolkit.lean
+  OverfullExplicit/Vendor/Toolkit2.lean
+Each of these files carries the original attribution and a description of the
+modifications in its header. The modifications are Copyright (c) 2026 PandaWill
+and are also licensed under the Apache License, Version 2.0.
+
+All other files are Copyright (c) 2026 PandaWill and licensed under the Apache
+License, Version 2.0.
+
+The project depends on Mathlib (github.com/leanprover-community/mathlib4,
+Apache License, Version 2.0), which is fetched at build time and not
+redistributed here.
